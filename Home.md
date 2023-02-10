@@ -1,1 +1,5 @@
-Welcome to the portfolio-site wiki!
+実装メモ
+
+＜課題＞
+・桜の動作をjQueryからVue.jsに変える
+・モーダルウィンドウの動きを改善
